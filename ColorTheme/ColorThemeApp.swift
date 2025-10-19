@@ -1,17 +1,14 @@
-//
-//  ColorThemeApp.swift
-//  ColorTheme
-//
-//  Created by Arjun PM on 10/19/25.
-//
-
 import SwiftUI
 
 @main
 struct ColorThemeApp: App {
+    
+    @StateObject private var themeManager = ThemeManager()
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(themeManager)
         }
     }
 }
